@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>book my show</title>
+        <style>
+            body {
+                margin:0;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .container {
+                display:grid;
+                grid-template-areas: 
+                "header header"
+                "nav nav"
+                "main iframe"
+                "footer footer";
+                grid-template-columns: 3fr 300px;
+                grid-template-rows: auto auto 3fr auto;
+                gap:10px;
+                height: 100vh;
+            }
+            .header {
+                grid-area: header;
+                color:red;
+                background-color:aliceblue;
+                font-size: 30px;
+                text-align: center;
+                margin:15px;
+            }
+            .nav {
+                grid-area: nav;
+                color:white;
+                background-color: antiquewhite;
+                width:auto;
+                box-sizing: border-box;
+                font-size: 20px;
+                display:flex;
+                padding:10px;
+                border: 2px solid yellow;
+                justify-content: space-around;
+                margin-left:0%;
+            }
+            div a {
+                color:brown;
+                font-weight: normal;
+                margin-right: 15px;
+                text-decoration: none;
+            }
+            .main {
+                grid-area: main;
+                background-color: white;
+                padding:10px;
+                font-size: 20px;
+                border-radius: 10px;
+            }
+            .iframe {
+                grid-area: iframe;
+                padding:0%;
+                float:right;
+                border: 2px solid grey;
+            }
+            .footer {
+                grid-area: footer;
+                background-color:grey;
+                color:black;
+                text-align: center;
+                padding:15px;
+            }
+            .images {
+                display: grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+                grid-template-rows: auto;
+                gap: 10px;
+                border-radius: 10px;
+                padding: 10px;
+                background-color:beige;
+            }
+            .picture {
+                border-radius: 10px;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">Book <b><i>my</i></b> Show</div>
+            <div class="nav">
+                <a href="movie.html">Movies</a>
+                <a href="stream.html">Stream</a>
+                <a href="event.html">Events</a>
+                <a href="play.html">Plays</a>
+                <a href="sports">Sports</a>
+                <a href="activity.html">Activity</a>
+            </div>
+            <div class="main">
+                <h3>Recommended Movies</h3>
+                <div class="images">
+                    <div class="picture">
+                      <img src="movie1.jpg" alt="image is not loaded" height="350px" width="200px">
+                      <p><b>movie:Kali-2898AD </b></p>
+                      <p><b>Cost: RS 200/-</b></p>
+                   </div>
+
+                  <div class="picture">
+                     <img src="movie2.jpg" alt="image is not loaded" height="350px" width="200px">
+                     <p><b>movie:Sitaramam</b></p>
+                     <p><b>Cost: RS 200/-</b></p> 
+                  </div>
+
+                  <div class="picture">
+                    <img src="movie3.jpg" alt="image is not loaded" height="350px" width="200px">
+                    <p><b>movie:Pushpa</b></p>
+                    <p><b>Cost: RS 200/-</b></p> 
+                  </div>
+
+                  <div class="picture">
+                    <img src="movie4.jpg" alt="image is not loaded" height="320px" width="200px">
+                    <p><b>movie:Saripodha Sanivaram</b></p>
+                    <p><b>Cost: RS 125/-</b></p> 
+                  </div>
+                </div>
+            </div>  
+            <div class="iframe">
+              <iframe src="https://www.flipkart.com/" height="500px" 
+                width="300px" 
+                frameborder="0"
+                name="iframe1" 
+                scrolling="yes">
+              </iframe>
+           </div>
+           <div class="footer">
+               <footer>&copy; @2025 book my show</footer>
+           </div> 
+        </div>
+    </body>
+</html>
